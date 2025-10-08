@@ -20,6 +20,8 @@
     "*.ts"
   ],
   "files": [
+    "subtaskbreakdown.ts",
+    "subtaskbreakdown-tests.ts",
     "dayplanner.ts",
     "gemini-llm.ts",
     "dayplanner-tests.ts"

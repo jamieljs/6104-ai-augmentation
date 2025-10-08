@@ -129,32 +129,32 @@ export async function testMixedScheduling(): Promise<void> {
     planner.displaySchedule();
 }
 
-/**
- * Main function to run all test cases
- */
-async function main(): Promise<void> {
-    console.log('🎓 DayPlanner Test Suite');
-    console.log('========================\n');
+// /**
+//  * Main function to run all test cases
+//  */
+// async function main(): Promise<void> {
+//     console.log('🎓 DayPlanner Test Suite');
+//     console.log('========================\n');
     
-    try {
-        // Run manual scheduling test
-        await testManualScheduling();
+//     try {
+//         // Run manual scheduling test
+//         await testManualScheduling();
         
-        // Run LLM scheduling test
-        await testLLMScheduling();
+//         // Run LLM scheduling test
+//         await testLLMScheduling();
         
-        // Run mixed scheduling test
-        await testMixedScheduling();
+//         // Run mixed scheduling test
+//         await testMixedScheduling();
         
-        console.log('\n🎉 All test cases completed successfully!');
+//         console.log('\n🎉 All test cases completed successfully!');
         
-    } catch (error) {
-        console.error('❌ Test error:', (error as Error).message);
-        process.exit(1);
-    }
-}
+//     } catch (error) {
+//         console.error('❌ Test error:', (error as Error).message);
+//         process.exit(1);
+//     }
+// }
 
-// Run the tests if this file is executed directly
-if (require.main === module) {
-    main();
-}
+// // Run the tests if this file is executed directly
+// if (require.main === module) {
+//     main();
+// }
